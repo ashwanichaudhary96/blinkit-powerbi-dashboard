@@ -1,20 +1,28 @@
-# blinkit-powerbi-dashboard
+# # Blinkit Power BI Dashboard
 
-project overview
-An interactive sales analysis dashboard built using microsoft power bi.
-tools & technologies
-microsoft power bi
-power query
-dax
-key Analysis
-total sales analysis
-outlet performance 
-item type analysis 
-fat content analysis
-outlet location analysis
+## Project Overview
 
-# project objective
-to analyze sales performance and generate meaningfull business insights.
+An interactive sales analysis dashboard built using Microsoft Power BI.
 
-Author
+## Tools & Technologies
+
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Visualization
+
+## Key Analysis
+
+- Total Sales Analysis
+- Outlet Performance Analysis
+- Item Type Analysis
+- Fat Content Analysis
+- Outlet Location Analysis
+
+## Project Objective
+
+To analyze sales performance and generate meaningful business insights using interactive dashboards.
+
+## Author
+
 Ashwani Kumar
