@@ -26,3 +26,6 @@ To analyze sales performance and generate meaningful business insights using int
 ## Author
 
 Ashwani Kumar
+## Dashboard Preview
+
+![Blinkit Dashboard](./Blinkit-Dashboard.png)
